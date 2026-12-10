@@ -17,6 +17,13 @@ window.SITE = {
   // To add one: copy an existing post in blog/, edit it, and add an entry here.
   posts: [
     {
+      url: "blog/when-our-tools-stop-working.html",
+      title: "When Our Tools Stop Working, Do We Stop Working Too?",
+      date: "2026-12-10",
+      description: "The recent HCP Terraform incident is a good reminder to look at the hidden dependencies in our infrastructure and DevOps tooling.",
+      fa: {"title": "وقتی ابزارها از کار می‌افتند، ما هم از کار می‌افتیم؟", "description": "اتفاقی که اخیراً برای HCP Terraform افتاد، بهانه خوبی است تا به وابستگی‌های پنهان‌مون در دنیای زیرساخت و DevOps فکر کنیم."},
+    },
+    {
       url: "blog/everyone-is-writing-code.html",
       title: "Everyone Is Writing Code, But Who's Still Contributing?",
       date: "2026-11-23",
