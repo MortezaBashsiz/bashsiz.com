@@ -5,6 +5,7 @@ Personal website of Morteza Bashsiz — a static site (HTML/CSS/JS, no build ste
 - Site settings, blog post list and videos: `assets/config.js`
 - New blog post: copy a file in `blog/`, edit it, and add it to `posts` in `assets/config.js`
 - Farsi pages live in `fa/`. To add a Farsi article, create its translated page under `fa/blog/`, add `fa: { title, description }` to the post entry, and link both versions using the language switcher and `hreflang` alternate links. Posts without a Farsi entry link to the English original.
+- For Persian posts, follow the voice of [وقتی ابزارها از کار می‌افتند، ما هم از کار می‌افتیم؟](fa/blog/when-our-tools-stop-working.html). Write as you would explain something to a colleague. Use everyday Persian, concrete examples, and conversational forms like «می‌تونیم» and «فرض کنید». Keep familiar technical terms such as CI/CD, Pipeline, Deploy, and Kubernetes in English. Explain unfamiliar terms in context. Apply the same tone to headings and summaries.
 
 ## Run locally
 

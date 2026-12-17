@@ -35,14 +35,14 @@ window.SITE = {
       title: "When AI Thinks for Us: Are We Making Our Brains Lazy?",
       date: "2026-11-22",
       description: "Cognitive offloading, the illusion of learning, and how to use AI without outsourcing your ability to think.",
-      fa: {"title": "وقتی هوش مصنوعی به‌جامون فکر می‌کنه، ذهنمون تنبل می‌شه؟", "description": "وقتی جواب آماده می‌گیریم، واقعاً چیزی یاد می‌گیریم؟ از واگذاری کار ذهنی و راه‌های مستقل فکر کردن می‌گم."},
+      fa: {"title": "وقتی هوش مصنوعی به‌جامون فکر می‌کنه، ذهنمون تنبل می‌شه؟", "description": "اگر امروز با کمک AI یه باگ رو حل کنیم، فردا بدون کمکش می‌تونیم توضیح بدیم مشکل از کجا بود؟"},
     },
     {
       url: "blog/how-we-scan-our-infrastructure-for-cves.html",
       title: "How We Scan Our Entire Infrastructure for CVEs",
       date: "2026-11-21",
       description: "A unified vulnerability monitoring system across Kubernetes, VMs, and containers — Trivy, CISA KEV, Prometheus, and actionable alerts.",
-      fa: {"title": "چطور آسیب‌پذیری‌های کل زیرساختمون رو پیدا می‌کنیم؟", "description": "چطور با Trivy و Prometheus آسیب‌پذیری‌های کوبرنتیز، ماشین‌های مجازی و کانتینرها رو یک‌جا زیر نظر می‌گیریم."},
+      fa: {"title": "چطور آسیب‌پذیری‌های کل زیرساختمون رو پیدا می‌کنیم؟", "description": "چطور با Trivy و Prometheus کلاسترهای Kubernetes، ماشین‌های مجازی و کانتینرهامون رو اسکن و مانیتور می‌کنیم؟"},
     },
     {
       url: "blog/bulshittropy.html",
