@@ -17,6 +17,13 @@ window.SITE = {
   // To add one: copy an existing post in blog/, edit it, and add an entry here.
   posts: [
     {
+      url: "blog/we-love-collecting-things-we-never-use.html",
+      title: "We Love Collecting Things We Never Use!",
+      date: "2026-12-18",
+      description: "Unread books, unwatched courses, and channels we never open: why we hoard information instead of learning from it.",
+      fa: {"title": "ما عاشق جمع کردن چیزهایی هستیم که هیچ‌وقت استفاده نمی‌کنیم!", "description": "کتاب‌های نخوانده، دوره‌های ندیده و کانال‌هایی که هیچ‌وقت سراغشان نمی‌رویم: چرا به جای یادگیری، اطلاعات انبار می‌کنیم؟"},
+    },
+    {
       url: "blog/when-our-tools-stop-working.html",
       title: "When Our Tools Stop Working, Do We Stop Working Too?",
       date: "2026-12-10",
