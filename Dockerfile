@@ -19,7 +19,9 @@ USER root
 RUN apk upgrade --no-cache \
  && find /usr/share/nginx/html -name '*.html' -exec \
       sed -i -E "s#(assets/[A-Za-z0-9_-]+\.(css|js))\"#\1?v=${VERSION}\"#g" {} + \
- && grep -q "?v=${VERSION}" /usr/share/nginx/html/index.html
+ && grep -q "?v=${VERSION}" /usr/share/nginx/html/index.html \
+ && sed -i "s#__VERSION__#${VERSION}#g" /etc/nginx/conf.d/default.conf \
+ && grep -q "\"${VERSION}\"" /etc/nginx/conf.d/default.conf
 USER 101
 
 EXPOSE 8080
