@@ -17,6 +17,13 @@ window.SITE = {
   // To add one: copy an existing post in blog/, edit it, and add an entry here.
   posts: [
     {
+      url: "blog/a-future-that-no-longer-belongs-to-us.html",
+      title: "A Future That No Longer Belongs to Us",
+      date: "2026-12-29",
+      description: "How much of our independence will we give up, one click at a time, for the convenience of AI?",
+      fa: {"title": "آینده‌ای که دیگر متعلق به ما نیست", "description": "هر بار که برای راحتی بیشتر روی «Accept» کلیک می‌کنیم، چقدر از اختیارمون رو به هوش مصنوعی می‌سپریم؟"},
+    },
+    {
       url: "blog/we-love-collecting-things-we-never-use.html",
       title: "We Love Collecting Things We Never Use!",
       date: "2026-12-18",
