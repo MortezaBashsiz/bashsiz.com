@@ -9,7 +9,7 @@ ARG VERSION=dev
 COPY deploy/nginx/default.conf /etc/nginx/conf.d/default.conf
 
 # Static site
-COPY --chown=101:101 index.html blog.html github.html youtube.html sudoer.html about.html /usr/share/nginx/html/
+COPY --chown=101:101 index.html blog.html github.html youtube.html sudoer.html about.html ads.txt /usr/share/nginx/html/
 COPY --chown=101:101 assets/ /usr/share/nginx/html/assets/
 COPY --chown=101:101 blog/   /usr/share/nginx/html/blog/
 COPY --chown=101:101 fa/     /usr/share/nginx/html/fa/
